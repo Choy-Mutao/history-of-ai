@@ -1,0 +1,964 @@
+{
+  "date": "2026-12-08",
+  "collectedAt": "2026-12-08T11:51:57.706Z",
+  "stats": [
+    {
+      "sourceId": "qbitai",
+      "fetched": 10
+    },
+    {
+      "sourceId": "leiphone",
+      "fetched": 20
+    },
+    {
+      "sourceId": "infoq-cn",
+      "fetched": 20
+    },
+    {
+      "sourceId": "sspai",
+      "fetched": 10,
+      "filtered": 10
+    },
+    {
+      "sourceId": "ithome",
+      "fetched": 60,
+      "filtered": 51
+    },
+    {
+      "sourceId": "geekpark",
+      "fetched": 30,
+      "filtered": 11
+    },
+    {
+      "sourceId": "oschina",
+      "fetched": 50,
+      "filtered": 31
+    },
+    {
+      "sourceId": "tmtpost",
+      "fetched": 18
+    }
+  ],
+  "items": [
+    {
+      "sourceId": "qbitai",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "link": "https://www.qbitai.com/2026/12/515992.html",
+      "publishedAt": "2026-12-08T10:33:26.000Z",
+      "summary": "就在明天，不见不散！",
+      "fingerprint": "e9ba94daba1363b7"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "link": "https://www.qbitai.com/2026/12/515980.html",
+      "publishedAt": "2026-12-08T08:12:21.000Z",
+      "summary": "守护从终端到边缘的核心数据资产",
+      "fingerprint": "e48a98c141c0dc83"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "link": "https://www.qbitai.com/2026/12/515954.html",
+      "publishedAt": "2026-12-08T05:59:40.000Z",
+      "summary": "87美元搓出复杂3D大作",
+      "fingerprint": "b47060a82bad7c31"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？",
+      "link": "https://www.qbitai.com/2026/12/515936.html",
+      "publishedAt": "2026-12-08T02:58:28.000Z",
+      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "fingerprint": "6e91660aa19213f1"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "link": "https://www.qbitai.com/2026/12/515917.html",
+      "publishedAt": "2026-12-08T02:51:50.000Z",
+      "summary": "45秒直出、70个全模态参考",
+      "fingerprint": "de52bb43ddb5ca6f"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "link": "https://www.qbitai.com/2026/12/515914.html",
+      "publishedAt": "2026-12-08T02:50:12.000Z",
+      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "fingerprint": "8eb348c096ba79eb"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "link": "https://www.qbitai.com/2026/12/515904.html",
+      "publishedAt": "2026-12-08T02:39:47.000Z",
+      "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+      "fingerprint": "ef29ba3f335e1e21"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+      "link": "https://www.qbitai.com/2026/12/515899.html",
+      "publishedAt": "2026-12-08T02:34:04.000Z",
+      "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+      "fingerprint": "0d1a4219a3dacd6c"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "link": "https://www.qbitai.com/2026/12/515891.html",
+      "publishedAt": "2026-12-08T01:01:02.000Z",
+      "summary": "做出“影像云平台+大模型”长期运营新模式",
+      "fingerprint": "6bd5f395f04bbfdf"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+      "link": "https://www.qbitai.com/2026/12/515883.html",
+      "publishedAt": "2026-12-08T00:50:07.000Z",
+      "summary": "MiniMax M4还在发力",
+      "fingerprint": "55b542d36581b362"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
+      "link": "https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html",
+      "publishedAt": "2026-12-08T09:25:00.000Z",
+      "summary": "人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。整机要走进真实场景、批量落地，前提是能以更低的成本、更快的节奏量产交付。 整机成本的大头，落在关节上。麦肯锡 2026 年 4 月发布的人形机器人供应",
+      "fingerprint": "74c0a5f9b7fe928c"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "首单已落地！国内首款口服减重GLP-1药物穆优达®在美团买药线上首发",
+      "link": "https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html",
+      "publishedAt": "2026-12-08T09:10:00.000Z",
+      "summary": "近日，礼来旗下口服小分子GLP-1体重管理药物穆优达®（奥氟格列隆钙片）正式上线美团买药，首批覆盖广州、深圳等城市连锁药店。该药是国内首个获批用于成人长期体重管理的口服小分子GLP-1药物。从获批上市到登陆用户“家门口的药店”，这款全球前沿创新药进入即时零售的周期大幅缩短至30天以内。 雷峰网 雷峰网",
+      "fingerprint": "709ca2fd91c2e1f0"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
+      "link": "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html",
+      "publishedAt": "2026-12-08T08:13:00.000Z",
+      "summary": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。他同时透露，目前他所知道的能够实现机器人规模化制造的竞争对手都在中国。 这一判断将人形机器人的量产能力推向产业关注的焦点。 2026 年，人形机器人行业并不缺 “ 量产 ” 口号，",
+      "fingerprint": "5efc85720625d02f"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "剪映官方插件独家上线豆包工作一周，使用次数超1000万",
+      "link": "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html",
+      "publishedAt": "2026-12-08T07:44:00.000Z",
+      "summary": "12月7日，豆包官方公布最新数据：自剪映官方插件独家上线豆包工作以来，一周内使用次数已超过1000万，位居豆包工作插件前列。目前，该插件已支持通过一句话调用剪映，完成视频剪辑与多轨编辑。 剪映插件（截图时间为12月4日晚，剪映插件上线一周） 据介绍，该插件将自然语言交互与剪映剪辑能力相结合。口播场景下，用户一句话即可完成粗剪，包括去重、口误、卡顿调整、字幕添加等，生成后可继续对话修改，或在剪映多轨",
+      "fingerprint": "1902b67166df45c4"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "碳硅道统｜全维推演（16）：基础研究——文明的认知根系",
+      "link": "https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html",
+      "publishedAt": "2026-12-08T07:41:00.000Z",
+      "summary": "基础研究，常常被大众简单视作科研领域的一个细分门类。但把视角拉长，穿透实验室、产业、政策，一直延伸到文明演化的尺度，它其实是一套多层嵌套的代际认知生产巨系统。在碳-硅异构文明的分析框架之下，它也是人类碳基心智对抗硅基系统概率性熵增的关键依托。 这套系统产出的，不只有论文与实验数据。一方面它不断产出全新认知，拓展人类对客观世界的理解；另一方面，它同样生成极具价值的负向知识——负向知识，是通过实验、观",
+      "fingerprint": "21843480fc5ab396"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "全维推演（15）｜基质‑意识符号映射假说：推(TUI)的拓扑、总线与演化范式",
+      "link": "https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html",
+      "publishedAt": "2026-12-08T07:38:00.000Z",
+      "summary": "联动前置：承接全维推演（1-14），沿用生物-电子混合系统六阶审计链条、八维问题域分析框架，为本系列高阶收敛推演。 本推演构建一套异构基质-认知系统的概念研究纲领，开展混合意识、跨介质信息系统相关思想实验。左石-右火“推(TUI)”作为思想示意图，用来直观呈现模型逻辑。文中涉及的各类理论工具仅作研究参考，不能直接等同于本推演的实证结论。研究过程需要区分推演推论和客观实证，区分信息处理功能与主观体验",
+      "fingerprint": "7b0de539be840bc9"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”",
+      "link": "https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html",
+      "publishedAt": "2026-12-08T06:37:00.000Z",
+      "summary": "近期，淘宝闪购“无声骑士”AI项目获选硅谷全球“创新图谱2026”，成为中国科技公司唯一代表。 “创新图谱2026”聚焦在真实世界中运行、并拿出可量化成果的项目，尤其看重可规模化与全球影响力。包括非洲AI数学教育、AI工具加速新抗生素发现、灾害评估AI等在内，今年共有五个项目从200多个案例中脱颖而出。 无声骑士”AI项目获选硅谷全球“创新图谱2026 图源：受访对象 作为AI解决真实问题的代表，",
+      "fingerprint": "0fc1ca99ed50ee31"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
+      "link": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html",
+      "publishedAt": "2026-12-08T06:29:00.000Z",
+      "summary": "在真实世界的工作流中，无论是构建一个代码工程，还是推进一项多阶段研究，模型面对的都不是单步的问答，而是环环相扣的决策链条。没有强大的推理作为支撑，长程规划极易在连续的交互中偏离轨道；而缺乏对真实工具环境的广泛经验，精妙的推演也只能停留在纸面。 强大的推理能力决定了思考的上限，丰富的环境交互决定了行动的广度，两者的合流，才是智能体走向实用化的前提。 当智能体开始深度融入日常开发与办公，将其带入手机与",
+      "fingerprint": "327fb685662ffefd"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
+      "link": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html",
+      "publishedAt": "2026-12-08T03:11:00.000Z",
+      "summary": "12 月 8 日消息，阶跃终端旗下大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 Amoo 可以一句话向微信联系人发送消息、发起语音或视频通话。发布以来，STEPX Neo 保持高频升级，产品能力与生态边界持续拓展，作为 AI 时代智能体终端的进化样本，持续为用户带来更好的使用体验。 目前，微信、QQ 音乐、微信读书、WorkBuddy 等",
+      "fingerprint": "391d219c05633b7d"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台",
+      "link": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html",
+      "publishedAt": "2026-12-08T03:06:00.000Z",
+      "summary": "雷峰网获悉，消费级 AR 品牌雷鸟创新（RayNeo）宣布完成由德礼高（DE RIGO）、广发信德、香江智景等机构共同投资的数亿元 C 轮融资，长飞基金、联通创新、金雨茂物、燕创资本、野草创投、鼎兴量子、英诺天使、容亿投资、TCL 等既有股东超额追投。目前，雷鸟创新已正式跻身全球科技独角兽行列。 此前，权威数据机构 Omdia 披露，截至 2026 年第三季度，雷鸟创新智能眼镜出货量突破 100 ",
+      "fingerprint": "e48c73c0acb73ae4"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "1688重启“B2B双11”商人节，多项采购优惠助力年终备货",
+      "link": "https://www.leiphone.com/category/industrynews/GZ2MfawU9AE2D8DR.html",
+      "publishedAt": "2026-12-08T03:00:00.000Z",
+      "summary": "12月8日，阿里巴巴旗下B2B平台1688宣布重启年度大促“商人节”。活动于12月8日预热，12月15日正式启动，12月16日至18日返场，主题为“好生意向全球，年终采购盛典”。 不同于面向消费者的购物节，商人节服务于批发、进货、找厂和定制等B2B采购需求，被称为“B2B行业的双11”。 活动期间，1688推出跨店每满200减20、单店满额包邮和店铺新客首单优惠三重叠加权益。其中，单店包邮门槛按行",
+      "fingerprint": "91e50c93d6c24ce0"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨",
+      "link": "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html",
+      "publishedAt": "2026-12-08T01:23:00.000Z",
+      "summary": "要闻提示 1.质询黄仁勋的23名参议员，19人接受了Anthropic政治献金！有人收了156万元 2.小米卢伟冰：内存涨价远未结束，手机价格还会继续上涨 3.上一轮最高涨超500元！大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机 4.MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT 5.张朝阳谈 AI 短剧：就",
+      "fingerprint": "a139747380ff3562"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "扣子官宣品牌升级为“TRAE轻量版”",
+      "link": "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html",
+      "publishedAt": "2026-12-07T10:22:00.000Z",
+      "summary": "据扣子官方公告，12 月 11 日起，扣子将更名为“TRAE 轻量版”，网页、客户端和 App 将同步启用新名称和品牌标识。更名后，扣子将纳入 TRAE 产品体系，用户原有的产品功能、已获得的权益和工作区数据保持不变。 新的官网域名将于 12 月 11 日同步启用，原扣子官网将迁至 lite.trae.cn，扣子编程将迁至 code-lite.trae.cn。此次域名调整不影响已部署服务和现有 A",
+      "fingerprint": "bc99dc6a0ea4b1c8"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "AI芯片越做越大，先进封装怎么跟？",
+      "link": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html",
+      "publishedAt": "2026-12-07T10:18:00.000Z",
+      "summary": "AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进的制程。但算力增加之后，如果内存不能及时把数据送给计算单元，再多的算力也很难用足。内存墙的问题再次凸显。 为了缓解内存墙，一个越来越常见的做法，是把采用不同工艺制造的计算芯粒、I/O芯粒和高带宽内存（HBM）放进同一个封装。计算与内存之间的距离缩短了，两者之间也能布置更多并行连接",
+      "fingerprint": "2d5698df34103e52"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "碳硅道统｜全维推演（14）‑生物—电子混合系统的六阶审计链条",
+      "link": "https://www.leiphone.com/category/industrynews/euVpWmXAwfv7sBRO.html",
+      "publishedAt": "2026-12-07T10:14:00.000Z",
+      "summary": "副标题：八维问题域｜本体论、认识论、证据科学、工程实践、公共传播、社会文明、制度伦理与元方法论联动审计 本文完整继承《全维推演（13）》全部证据基线：E1观测事实、E2解释模型、E2-H待检验假说、E3开放思辨猜想，五级跨域迁移闸门、四级实验链条与3D-MIND全部个案审计结论。 《全维推演（13）》相关延伸思考材料仅作为内部思考归档资料，不对外公开发布。本文为独立挂载的元方法层，不替换、不修改1",
+      "fingerprint": "9bffc8c5a69aaac8"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "独家丨Adobe Zhoutong Zhang将加入腾讯混元",
+      "link": "https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html",
+      "publishedAt": "2026-12-07T10:12:00.000Z",
+      "summary": "雷峰网从多方获悉，Adobe研究科学家Zhoutong Zhang加入腾讯混元。据知情人士透露，他将从事 VAE 相关研发。 Zhoutong Zhang本科毕业于清华大学电子工程系，2022年获麻省理工学院博士学位，师从计算机视觉学者William T. Freeman。读博期间，他曾在Facebook AI Research和Google Research实习，毕业后加入Adobe。在Adob",
+      "fingerprint": "4d1f6c8173792e62"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺",
+      "link": "https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html",
+      "publishedAt": "2026-12-07T08:59:00.000Z",
+      "summary": "副标题-活体神经计算原型的实证边界·假说拆解·工程推演·文明风险的完整审计 面向科普受众、脑工程与AI从业者、社会文明思辨读者。 核心铁律：体外动物神经实验结论不能直接等价于人源系统定论；功能表现相似不等于底层机理同源；逻辑自洽不等于现实成立；遇到证据不足保留未知，不以猜想填补事实缺口；类比仅生成假说，类比不可充当实证证据；外部科研实验只可作为参照素材，不可自动为本谱系理论完成物理证明。 提示：文",
+      "fingerprint": "c099f7f1c7c808da"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "商汤大装置携手昆明市呈贡区，打造万P国产智算集群",
+      "link": "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html",
+      "publishedAt": "2026-12-07T08:09:00.000Z",
+      "summary": "12月4日-6日，2026腾冲科学家论坛举行，诺贝尔奖、图灵奖得主以及120余位院士、98位国内外大学校长在内的千余位专家学者和企业家、金融家代表齐聚腾冲，以“科学·智创世界绿引未来”为主题，共话人工智能、科技创新与产业发展。 在开幕式仪式现场， 云南省昆明市呈贡区与商汤大装置正式签约 ，商汤云南智算集群建设项目落地呈贡区。 双方将携手在呈贡区，共建国产智算中心并探索Token工厂运营模式。项目分",
+      "fingerprint": "4a933e0e1983e28a"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "中国电信举行资本生态合作论坛，蚂蚁灵波等企业参与战略签约",
+      "link": "https://www.leiphone.com/category/industrynews/1XxyZ5Ni9py4mOft.html",
+      "publishedAt": "2026-12-07T07:21:00.000Z",
+      "summary": "近日，中国电信资本生态合作论坛上，蚂蚁灵波科技作为产业代表之一，与中国电信签署了资本生态战略合作协议。据悉，中国电信将与包括蚂蚁灵波在内的产业合作伙伴，共同探索具身智能等前沿技术在企业数字化进程中的实践，通过产投联动、生态协同，推动技术、产业与应用场景深度融合。 （图：蚂蚁灵波等企业与中国电信签署合作协议） 今年下半年以来，具身智能开始转向多场景的产业落地验证。作为标杆企业之一，蚂蚁灵波已与多家产",
+      "fingerprint": "724f24d0d7dfa2b5"
+    },
+    {
+      "sourceId": "leiphone",
+      "title": "伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐」，需注意哪 4 点？| ACM MM 2026",
+      "link": "https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html",
+      "publishedAt": "2026-12-07T06:01:00.000Z",
+      "summary": "有时候，大模型比现实中的网络罪犯更懂心理操控。 作者丨 徐晓飞 编辑丨 张 驰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会。 十多年前，在一次针对青少年网络安全认知的访谈中，一名 15 岁女孩给出了极其直白的回答",
+      "fingerprint": "69e0c9c85de5104d"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+      "link": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T18:45:27.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "ece2d4418eae5d24"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+      "link": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T18:33:56.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "5711ea4d98807ff4"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "link": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T18:24:43.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "a60cb416c030c206"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名",
+      "link": "https://www.infoq.cn/article/DbDBSiA5sPcs0VKL2Q0Y?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T18:17:21.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "0ad98dac1d1534b2"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "link": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T16:44:41.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "a96710705572c267"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "link": "https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T16:23:48.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "ff7beea8c8811319"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "link": "https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T16:19:46.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "e80e98be43d155ac"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "link": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T16:02:43.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "0781ee78a0d496ee"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "link": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T15:37:47.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "59d3c9030bd65474"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码",
+      "link": "https://www.infoq.cn/article/CwlEZFgqNfjqqj4dtpzw?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "13038a2050332f31"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+      "link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "e1ca0a6a33f491b4"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
+      "link": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T14:52:41.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "2a1bd7a4fd5b4357"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗",
+      "link": "https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T14:41:04.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "f2a8d6fe26937987"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+      "link": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T14:18:16.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "72b3fea360b2d42a"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+      "link": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "f7b3221614a43ebb"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+      "link": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T13:00:00.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "8c272ed4fb85d32f"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "696c6ecad2373598"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+      "link": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "3a7b8fcd82cd9dea"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
+      "link": "https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "511e2f90258e151e"
+    },
+    {
+      "sourceId": "infoq-cn",
+      "title": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+      "link": "https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "summary": "点击查看原文>",
+      "fingerprint": "53d4697b0883975e"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战",
+      "link": "https://www.ithome.com/1/038/841.htm",
+      "publishedAt": "2026-12-08T11:27:06.000Z",
+      "summary": "IT之家 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。 此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，字节跳动将抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队整合， 分别由支颖、梁宇明和刘作涛负责 。AI 业务",
+      "fingerprint": "93bd74d799555b9f"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "国内首个智驾险在北京试点落地：首批覆盖小米、理想、赛力斯等八家车企",
+      "link": "https://www.ithome.com/1/038/822.htm",
+      "publishedAt": "2026-12-08T10:11:36.000Z",
+      "summary": "IT之家 12 月 8 日消息，据《财经》杂志今日报道，国内首个智能网联新能源汽车商业保险已在北京开启试点。 该产品覆盖 L2 至 L4 级智能网联新能源汽车，首批纳入八家车企的 372 款 L2 级家用车型，包括北汽、理想、小米、赛力斯、蔚来、吉利、一汽和小鹏。此外，北汽的 L3 级车辆及卓越远方在北京高级别自动驾驶示范区运营的 L4 级车辆也在保障范围内。 试点初期，该专属产品主要面向新能源新",
+      "fingerprint": "3ef0395ce6339d7c"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "国内首家：腾讯 WorkBuddy 宣布接入苹果 Keynote 讲演、Pages 文稿与 Numbers 表格",
+      "link": "https://www.ithome.com/1/038/783.htm",
+      "publishedAt": "2026-12-08T09:57:37.000Z",
+      "summary": "IT之家 12 月 8 日消息，腾讯 WorkBuddy 团队今日发文，宣布接入苹果 Keynote 讲演、Pages 文稿和 Numbers 表格三款办公应用，并称是国内首个接入这三款应用的办公智能体。 根据官方介绍，WorkBuddy 在 Mac 上通过苹果提供的 MCP（IT之家注：Model Context Protocol，即模型上下文协议，用于让 AI 模型与外部应用和数据源交互）连接",
+      "fingerprint": "88bb925669718fcf"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "研究人员曝光黑客在 GitHub 批量创建虚假热门软件仓库，以此传播 ClickFix 信息窃取恶意软件",
+      "link": "https://www.ithome.com/1/038/780.htm",
+      "publishedAt": "2026-12-08T09:54:07.000Z",
+      "summary": "IT之家 12 月 8 日消息，安全研究人员 MAT Armel 发文，透露黑客在 GitHub 建立大量虚假的 GitHub 仓库，冒充 ChatGPT、Zoom、VMware Workstation、Adobe Premiere Pro 和 Docker Desktop 等热门软件，以此传播 ClickFix 信息窃取恶意软件。 根据 Armel 发布的调查报告，攻击者于 11 月 22 日在",
+      "fingerprint": "d7cc2660d5a29442"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
+      "link": "https://www.ithome.com/1/038/774.htm",
+      "publishedAt": "2026-12-08T09:46:42.000Z",
+      "summary": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。 他表示，外界估算的巨额身家并不意味着自己拥有同等规模的现金。随着人工智能和机器人技术发展，商品与服务成本可能大幅下降，未来富人与普通人在实际消费体验上的差距也有望逐渐缩小。 马斯克解释称，其个人财富主要来自持有的特斯拉、SpaceX 等公",
+      "fingerprint": "454f789c9eb6bd7e"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "消息称 AI 内容创作平台 Higgsfield 估值四个月翻两倍，已接近 150 亿美元",
+      "link": "https://www.ithome.com/1/038/759.htm",
+      "publishedAt": "2026-12-08T09:27:30.000Z",
+      "summary": "IT之家 12 月 8 日消息，彭博社当地时间昨日报道称，AI 内容创作平台 Higgsfield 正接近完成一笔新融资。该企业 最新估值接近 150 亿美元 （IT之家注：现汇率约合 1,001.96 亿元人民币） ， 约为今年八月时的 54 亿美元的三倍 。 Higgsfield 通过八月融资筹集了 4 亿美元，投资方包括高盛、英特尔、NTT DOCOMO、英伟达、三星等知名企业。 消息人士透",
+      "fingerprint": "b5123585ed1ed32a"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "调查发现：质询英伟达黄仁勋的 23 名美国参议员中，有 19 人曾接受 Anthropic 政治捐款",
+      "link": "https://www.ithome.com/1/038/714.htm",
+      "publishedAt": "2026-12-08T08:40:45.000Z",
+      "summary": "IT之家 12 月 8 日消息，美国参议院于 12 月 3 日就 AI 芯片出口管制问题举行听证会，英伟达 CEO 黄仁勋在会上接受多名参议员质询。 调查作家凯文・巴斯（Kevin Bass）12 月 4 日披露称，参与质询的 23 名参议员中，有 19 人曾接受与 Anthropic 相关的政治捐款，涉及金额合计约 120 万美元 （IT之家注：现汇率约合 801.6 万元人民币） 。 根据美国",
+      "fingerprint": "84672a249bfcbd32"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "《雷曼：传奇再叙》藏彩蛋，暗讽某些游戏公司大量使用 AI",
+      "link": "https://www.ithome.com/1/038/701.htm",
+      "publishedAt": "2026-12-08T08:11:26.000Z",
+      "summary": "IT之家 12 月 8 日消息，据游戏媒体 PC Gamer 今天报道，最近有玩家发现，育碧新作《雷曼：传奇再叙》暗藏一段语音彩蛋， 暗中讽刺某些游戏公司大量使用生成式 AI ，并裁掉开发人员。 IT之家从原报道获悉，要触发这个彩蛋首先要打开游戏的语音朗读功能（仅限英语），然后在暂停菜单中用手柄输入以下按键：→ → ← ← ↑ ↓ ↑ ↑ ↑ → → ← ← ↑ ↓ ↑ ↑ ↑。 输入这组按键组合",
+      "fingerprint": "31db3c51cddaa1b8"
+    },
+    {
+      "sourceId": "ithome",
+      "title": "阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话",
+      "link": "https://www.ithome.com/1/038/695.htm",
+      "publishedAt": "2026-12-08T08:07:33.000Z",
+      "summary": "IT之家 12 月 8 日消息，阶跃终端今日宣布， 旗下 STEPX Neo 手机正式支持微信 A2A 能力 。 经用户授权并确认后， 个人智能体阶跃 Amoo 可实现一句话向微信联系人发送消息、发起语音或视频通话 ，为 STEPX Neo 智能体手机用户带来更加丰富与便捷的社交沟通体验。 据IT之家此前报道，今年 10 月，阶跃终端首款大模型原生智能体手机 STEPX Neo 先行版 正式发布，",
+      "fingerprint": "d693dc0f9fbfe721"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+      "link": "http://www.geekpark.net/news/375031",
+      "publishedAt": "2026-12-08T00:41:13.000Z",
+      "summary": "特斯拉与 SpaceX 终止合并评估，盘前跌超 10% SpaceX 在提交给美国证券交易委员会的文件中披露，董事会特别委员会此前曾评估与特斯拉合并的可能性，但双方未能就交易价格及其他条款达成一致，决定终止合并方案评估，并解散特别委员会。SpaceX 表示，未来将继续执行独立运营的战略与使命。 此前，马斯克于 10 月 20 日确认双方董事会已成立独立特别委员会，探讨潜在合并事宜。按当时收盘价计算",
+      "fingerprint": "e2fdfa088b225316"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+      "link": "http://www.geekpark.net/news/375030",
+      "publishedAt": "2026-12-07T17:43:52.000Z",
+      "summary": "作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款 内部代号 M78 的模型测试名额。 几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌。 但对比到一半，大家突然发现，好像有一点点不对。 M78 是什么？是传说中的光之国，是距离地球 300 万光",
+      "fingerprint": "f2dac79b426370fa"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "国产大模型，出了一口恶气",
+      "link": "http://www.geekpark.net/news/375027",
+      "publishedAt": "2026-12-07T14:19:00.000Z",
+      "summary": "作者｜宇航猿 编辑｜靖宇 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 一头是海外巨头收紧了反蒸馏防线。10 月中旬，Anthropic 升级防护，声称把平台上疑似外部提取的推理数据压低了九成以上；到了 11 月 20 日，OpenAI 新版使用政策正式生效，明令禁止用它的模型输出去训练竞品、搭建强化学习环境或提供评分反馈。很快，外媒就传出国内部分团队研发成本抬升、被迫寻找替代方案的",
+      "fingerprint": "4483452bba15d3c8"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
+      "link": "http://www.geekpark.net/news/374949",
+      "publishedAt": "2026-12-07T00:27:55.000Z",
+      "summary": "美国司法部：目前没有证据表明英伟达或其 CEO 黄仁勋涉嫌犯罪 12 月 6 日晚，英伟达暗盘日内涨超 7.37%。消息面上，据央视新闻报道，当地时间 12 月 6 日，美国司法部长托德&middot;布兰奇在接受采访时表示，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。 布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但英伟达一直在配合相关调查。 针对特朗普此",
+      "fingerprint": "8b745eb2fb4a179e"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+      "link": "http://www.geekpark.net/news/374941",
+      "publishedAt": "2026-12-06T00:38:58.000Z",
+      "summary": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时，分别发现一些用于保护互联网安全",
+      "fingerprint": "56c14646f17f3188"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "link": "http://www.geekpark.net/news/374937",
+      "publishedAt": "2026-12-05T08:44:58.000Z",
+      "summary": "作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切。 20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。 在当时看来，这两项服务做了一项突破性的尝试：把存储和计算从企业自己的数据中心里抽离出来，变成任何开发者都可以通过 API 调用的基础设施。开发者不再需要先购买服务器、建设机房、配置存储",
+      "fingerprint": "00a1216d18b2e6ef"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "link": "http://www.geekpark.net/news/374935",
+      "publishedAt": "2026-12-05T08:38:28.000Z",
+      "summary": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。 和今年流行",
+      "fingerprint": "50cb298589f23731"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "link": "http://www.geekpark.net/news/374930",
+      "publishedAt": "2026-12-05T00:10:10.000Z",
+      "summary": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。 据报道，套件售价维持 6.4",
+      "fingerprint": "bdc25489fd2fdad8"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "link": "http://www.geekpark.net/news/374873",
+      "publishedAt": "2026-12-04T00:48:00.000Z",
+      "summary": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上",
+      "fingerprint": "46c5f9bf1908ffdc"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
+      "link": "http://www.geekpark.net/news/374816",
+      "publishedAt": "2026-12-03T00:49:32.000Z",
+      "summary": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。 根据 DeepSeek 披露的线上数据，在指定",
+      "fingerprint": "9715f0389e26c26b"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "机器人开始求签了，年轻人还想让它干点什么？",
+      "link": "http://www.geekpark.net/news/374784",
+      "publishedAt": "2026-12-02T04:16:32.000Z",
+      "summary": "具身智能正在从「少数人的玩具」，走向大众应用。 作者｜Li Yuan 编辑｜郑玄 神明会眷顾机械臂吗？ 在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。 他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬上桌面，让机械臂掷下一对月牙形的杯筊。一阴一阳，就算得到神明应允。 两人还准备了签筒，想把求签的流程也交给机器人。人用手晃一晃的事",
+      "fingerprint": "c0e7342e375ed318"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
+      "link": "http://www.geekpark.net/news/374758",
+      "publishedAt": "2026-12-02T00:26:51.000Z",
+      "summary": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。 Kyber Galaxy 搭载英伟达 Rubin GPU 和 36 颗 Vera CPU，通过 NVL",
+      "fingerprint": "71b6fb15f45acd43"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+      "link": "http://www.geekpark.net/news/374752",
+      "publishedAt": "2026-12-01T13:28:22.000Z",
+      "summary": "在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。 11 月 30 日，Anthropic CEO Dario Amodei 发表长文，说公司先给自己定下试验性的规矩，能力明显更强的新模型训练完后，头 14 天不拿去研究怎么提升下一代模型。他还说，公司把下一代模型的训练从 11 月推到了明年 1 月。 同一天，OpenAI C",
+      "fingerprint": "0b7fd919557f4ef9"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
+      "link": "http://www.geekpark.net/news/374751",
+      "publishedAt": "2026-12-01T12:01:09.000Z",
+      "summary": "作者｜ Moonshot 编辑｜郑玄 这是我第三次体验 AI 视频创作工具 LibTV，这一次，我拿它来玩梗了。 第一次体验 LibTV 时，我花了不少时间研究它的无限画布，琢磨不同模型、素材和节点之间如何协作。后来 LibTV 上线了 Agent，我又尝试全程只用自然语言，和 AI 一起做短片。 12 月 1 日，LibTV 正式推出了 APP，这次的 Slogan 是「无限画布，装进口袋！」 ",
+      "fingerprint": "fe80e8bdf4356fcd"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
+      "link": "http://www.geekpark.net/news/374731",
+      "publishedAt": "2026-12-01T05:58:59.000Z",
+      "summary": "作者｜宇航猿 编辑｜靖宇 不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词： 「human」（人类）。 剑桥词典选出的年度词汇&mdash;&mdash;人类｜图片来源：Cambridge Dictionary 词典编辑部给出的理由很扎实。随着人工智能深度渗透日常，人们在过去一",
+      "fingerprint": "a026033afd1bd168"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
+      "link": "http://www.geekpark.net/news/374705",
+      "publishedAt": "2026-12-01T00:20:38.000Z",
+      "summary": "黄仁勋预计缺席 GTC 大会，与国会听证撞期 11 月 30 日，据外媒报道，英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度 GTC 开发者大会发生罕见的「撞期」。 最新的日程冲突显示，在 12 月 1 日原定发表 GTC 主题演讲的同一天，黄仁勋必须接受美国众议院三个委员会的闭门质询，随后在 12 月 3 日作为唯一证人出席参议院银行委员会的公开",
+      "fingerprint": "d37f513952d80f87"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
+      "link": "http://www.geekpark.net/news/374702",
+      "publishedAt": "2026-11-30T14:14:42.000Z",
+      "summary": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。 在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。",
+      "fingerprint": "0e760933bdf248bd"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+      "link": "http://www.geekpark.net/news/374703",
+      "publishedAt": "2026-11-30T14:10:44.000Z",
+      "summary": "头图来源：智谱 近日，智谱发布了新一代旗舰大模型 GLM-5.4。这一次，模型迭代的逻辑和过去有所不同。 前两年，每一代新模型发布，讲的大多是一个关于模型能力的故事：更大的参数、更高的跑分，以及新的能力边界。而 GLM-5.4 的核心变化却是在底层架构&mdash;&mdash;智谱首次在 750B 级旗舰基座上落地 Loop Transformer 架构，试图通过重复利用网络层提升计算深度，在不",
+      "fingerprint": "d615ccb49332e8d2"
+    },
+    {
+      "sourceId": "geekpark",
+      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+      "link": "http://www.geekpark.net/news/374701",
+      "publishedAt": "2026-11-30T14:05:53.000Z",
+      "summary": "头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破 1000 万，成为有史以来达成这一速度最快的 12 款",
+      "fingerprint": "38f251715f3abb8f"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开",
+      "link": "https://www.oschina.net/news/504146",
+      "publishedAt": "2026-12-08T11:26:06.000Z",
+      "summary": "Agentic AI时代，技术高速演进正在重塑开发范式，开源开放的软件成为驱动AI产业持续创新的关键动力。2026年12月12日，以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，将在北京中关村国际创新中心举办。本次大会将汇聚开源领域技术专家、产业伙伴与开发者，共同探讨AI软件开源发展趋势，深度拆解前沿技术与落地...",
+      "fingerprint": "9fac32666507b5d2"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "活动预告 | 灵玑 OS 开源开发者线下沙龙将于 12 月 11 日举行",
+      "link": "https://my.oschina.net/u/4806939/blog/19828603",
+      "publishedAt": "2026-12-08T09:46:37.000Z",
+      "summary": "12 月 11 日，2026 灵玑 OS 开源开发者线下沙龙将在京举行。现场将带来跨端记忆引擎、开源智能体基础框架两项技术分享，以及多 Agent 协同生态产业圆桌，集中呈现灵玑 OS 在智能体基础设施方面的技术探索。",
+      "fingerprint": "0bdec56a8ced0911"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "qKnow 智能体构建平台开源版 v2.4.5 发布：上线可视化系统配置，支持站点信息与品牌资源自定义",
+      "link": "https://www.oschina.net/news/504135",
+      "publishedAt": "2026-12-08T07:05:25.000Z",
+      "summary": "qKnow 智能体构建平台开源版 v2.4.5 正式发布。本次更新新增可视化系统配置页面，支持在线修改站点基础信息、备案信息及登录页和系统品牌素材，无需修改源码或重新打包，即可完成平台品牌自定义。 开源地址： https://gitee.com/qiantongtech/qKnow 01 系统配置：新增可视化配置页面 v2.4.5 新增可视化系统配置页面，将站...",
+      "fingerprint": "d852784067b21f28"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "AI 比我聪明了，然后呢？",
+      "link": "https://www.oschina.net/news/504125/ai-is-smarter-than-me",
+      "publishedAt": "2026-12-08T03:21:06.000Z",
+      "summary": "知名安全黑客 George Hotz 写了篇标题叫《AI is Now Smarter than Me》的文章。里面没有修饰，就一句话：GPT Astra 6.2 是他见过第一个在小规模代码上能超过自己的模型。 他给了三个具体证据，都很有说服力。 一是让所有模型做 10-411 课程第一周的作业，Astra 是唯一一个隐藏测试零失败的，而它的代码长度只有 Kimi、O...",
+      "fingerprint": "628d5788c49e147c"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置",
+      "link": "https://www.oschina.net/news/504120",
+      "publishedAt": "2026-12-07T16:59:45.000Z",
+      "summary": "星奈 Sena Prompt Pet 发布 v2.2.1，修复了 v2.2.0 撤回的提示词自动角色路由问题（多模态/视频编辑任务不再被误判到文生视频）。 本版更新： 修复自动角色路由误判；装过 v2.2.0 的用户请覆盖安装 v2.2.1，设置和数据保留。 五套皮肤全部回归：星月学院、青瓷云鹤、锦鲤灯会、山海星图、草莓甜心，每套带专属道具和舞蹈...",
+      "fingerprint": "90420171088c278a"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
+      "link": "https://www.oschina.net/news/504114",
+      "publishedAt": "2026-12-07T08:59:04.000Z",
+      "summary": "微软最近开源的 Freehand 是一个 agent harness（智能体运行框架），它做的事情可以用一句话说完：把决定权全交给模型。README 里的对照表列得很清楚——常规 harness 用长系统提示词规定策略、铺几十个预制工具、靠固定阈值决定什么事该忘；Freehand 只给一段纯描述性的运行环境说明、一个 bash，然后让模型自己决定其余...",
+      "fingerprint": "210d575db7762a09"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "🔥ApiGo接口发布平台 v5.6.1 发布",
+      "link": "https://www.oschina.net/news/504104",
+      "publishedAt": "2026-12-07T03:36:21.000Z",
+      "summary": "ApiGo（apigo.cn） 是一款基于 AI 技术的企业级低代码 API 开发与治理平台。 通过 AI 办公智能体使用自然语言对话即可将数据变成标准 REST API 和MCP服务， 实现从设计、开发到运维的全生命周期AI智能化管理。支持WorkBuddy、千问办公、豆包等AI办公平台MCP接入。平台内置支持多数据源（mysql、oracle 、postgresql、Kin...",
+      "fingerprint": "a3c0d8239a8cbf86"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "Anthropic 和 OpenAI 就密码学领域最新进展发表联合声明",
+      "link": "https://www.oschina.net/news/504102/anthropic-openai-joint-statement-cryptography",
+      "publishedAt": "2026-12-07T03:14:48.000Z",
+      "summary": "Anthropic 和 OpenAI 在 12 月 5 日发了一份联合声明。措辞很克制，但底下的事不小：两家在测试未发布模型时，各自独立发现保护互联网的某些密码学存在弱点。 要点是这几句：弱点出在底层数学里，一直就存在；不影响 NIST 的后量子标准；对公众不是即时威胁。 两家立刻报了美国政府，之后一直紧密配合，包括在披露什么、...",
+      "fingerprint": "70c10903c5fc2886"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "SmartCall v2.1.0发布 VoxLock防旁人打断 AI通话只响应主叫",
+      "link": "https://www.oschina.net/news/504101",
+      "publishedAt": "2026-12-07T02:57:09.000Z",
+      "summary": ":book: 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 音频链路：通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话；Java 侧专注呼叫控制、会话编排与业务集成，延迟更低、并发更强。 引入依赖、声明一个..",
+      "fingerprint": "c23ddd51043819b6"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "Termexo v0.21.5 发布，新增手机远程终端图片粘贴与上传进度",
+      "link": "https://www.oschina.net/news/504085",
+      "publishedAt": "2026-12-06T12:59:45.000Z",
+      "summary": "Termexo 是一个开源的本地 AI 编程终端工作台，可以把 Codex CLI、Claude Code 等会话集中在同一工作区，离开电脑后也能通过手机继续操作。v0.21.5 改进了多终端切换和远程交互。 终端切换器可以搜索标签，悬停时放大当前卡片并预览近期输出。靠近边缘时，列表会滑动，露出被遮住的卡片，方便先确认内容再切换。终端里的...",
+      "fingerprint": "b77bd185d9768b27"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
+      "link": "https://www.oschina.net/news/504081",
+      "publishedAt": "2026-12-06T10:48:22.000Z",
+      "summary": "Apache Casbin 社区发布白皮书《Zero Trust Authorization for AI Agents》，面向安全负责人和架构师，讨论 AI Agent 进入生产后如何用零信任的方法做授权。 白皮书认为，Agent 在运行时自己决定调用哪些工具、带什么参数，而影响它决定的文本可能来自用户、网页、邮件、共享文档、其他工具的输出或其他 Agent。Agent 不...",
+      "fingerprint": "2844962b950555de"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "Verre 0.6.0 发布，降低空闲占用并支持手机推送",
+      "link": "https://www.oschina.net/news/504076",
+      "publishedAt": "2026-12-04T22:58:11.000Z",
+      "summary": "开源 AI 编程命令行客户端 Verre 于 12 月 4 日发布 0.5.6 和 0.6.0。Verre 基于 Rust 和系统原生 WebView（Tauri 2），可在同一窗口使用本机已安装并登录的 Codex、Claude Code 等编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或 MCP，可在「原始日志」中查看底层通信。 0.6.0 主要更新 降低后台占用。后台..",
+      "fingerprint": "9a91ce755f81abf3"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语",
+      "link": "https://www.oschina.net/news/504072",
+      "publishedAt": "2026-12-04T11:30:13.000Z",
+      "summary": "额度源从 17 个开到 28 个，你还能自己再接一个。 QuotaPanel 是个桌面小面板，把 Claude、Codex、Cursor、DeepSeek 这些分散在各家后台的额度收进一张卡片：用了多少、还剩多少、什么时候重置。这一版做了三件事：额度源补到 28 个并开放自定义接口，查询失败不再把上次的数据冲成红色「已超限」，界面多了俄语。 :arr...",
+      "fingerprint": "1517890baa97d4e1"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验",
+      "link": "https://www.oschina.net/news/504071",
+      "publishedAt": "2026-12-04T10:25:37.000Z",
+      "summary": "phimint v0.16.0 已发布（2026-12-04）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版讲三件事：给 agent 一条能进 CI 的体检裁决、模型降级不再静默、升级先验签再换二进制。 phimint doctor：一条 CI 能门禁的裁决 agent 干活前最怕的是「配...",
+      "fingerprint": "56f91f63546ca4c2"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
+      "link": "https://www.oschina.net/news/504062",
+      "publishedAt": "2026-12-04T06:23:02.000Z",
+      "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
+      "fingerprint": "605d88d27dfc4dbc"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "DeepSeek 发布开源 AI 风险管控文件",
+      "link": "https://www.oschina.net/news/504061",
+      "publishedAt": "2026-12-04T06:11:38.000Z",
+      "summary": "DeepSeek 在官网发布了一份《Deepseek AI 系统性风险管理政策摘要》。这份文件不长，但有一处内容值得关注：当模型能力达到或超过全球前沿水平时，除非能证明剩余风险与安全红线之间有充分的安全裕度，否则不得公开模型权重。 DeepSeek 一直是开源阵营里最激进的那一家——MIT 协议、全套权重、连推理工具代码都放出来。...",
+      "fingerprint": "b27ed8d5e1e0440f"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "MiniMax M4 发布，2.74 万亿参数的原生多模态模型",
+      "link": "https://www.oschina.net/news/504057/minimax-m4",
+      "publishedAt": "2026-12-04T02:55:33.000Z",
+      "summary": "MiniMax 宣布推出最新多模态模型 M4：2.74 万亿参数、单 Token 激活 660 亿、百万 Token 上下文，原生多模态，并表示这是他们迄今训练过的最智能的模型。在大部分能观测的任务上，包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的...",
+      "fingerprint": "7656e22f6f1fd605"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "英伟达把超算送上天，下一步是轨道数据中心",
+      "link": "https://www.oschina.net/news/504053",
+      "publishedAt": "2026-12-04T02:28:29.000Z",
+      "summary": "NVIDIA 在 GTC DC 大会上发布了 Kyber Galaxy——一台专门为太空设计的 AI 超算。明年随 SpaceX 发射。 它是“地球版” Vera Rubin NVL72 机架的缩小版，跟 SpaceX 合作设计。体积大概是标准 Vera Rubin NVL72 的三分之一，装 72 颗 Rubin GPU 和 32 颗 Vera CPU，密度跟全尺寸版本一样。GPU 和 CPU ",
+      "fingerprint": "ed7ba00396659352"
+    },
+    {
+      "sourceId": "oschina",
+      "title": "Verre 0.5.5 发布，升级语音输入与会话搜索",
+      "link": "https://www.oschina.net/news/504046",
+      "publishedAt": "2026-12-03T20:35:55.000Z",
+      "summary": "开源 AI 编程命令行客户端 Verre 于 12 月 3 日先后发布 0.5.4 和 0.5.5。本次更新涵盖语音输入、局域网远程、时间线和会话搜索。Verre 基于 Rust 和系统原生 WebView（Tauri 2），可在同一窗口使用本机已安装并登录的 Claude Code、Codex 等 22 种内置编程代理，也支持自定义 ACP 工具。它不注入系统提示词或 MCP，可通...",
+      "fingerprint": "db5bd2f521dc71ef"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "企业AI Coding的生产率J曲线，怎样越过谷底",
+      "link": "https://www.tmtpost.com/8233169.html",
+      "publishedAt": "2026-12-08T11:33:39.000Z",
+      "summary": "世界上没有两家完全相同的企业，哪怕做着一样的生意、卖着类似的产品，但是众多企业的探索和实践汇聚，就能观察出一些共性。",
+      "fingerprint": "acb631c245a30260"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "中美数据中心正在走两条不同的路",
+      "link": "https://www.tmtpost.com/8228788.html",
+      "publishedAt": "2026-12-08T11:10:28.000Z",
+      "summary": "即便中美各自有发展过程中的难点，但数据中心的建设脚步却不会停下。",
+      "fingerprint": "c617876304f6e696"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "一句“饭桌寒暄”，暴露了小红书的商业IP焦虑",
+      "link": "https://www.tmtpost.com/8232820.html",
+      "publishedAt": "2026-12-08T11:07:03.000Z",
+      "summary": "脆弱的原生感。",
+      "fingerprint": "e853ef1313fd76d8"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "虞仁荣84亿并购疑点重重，豪威集团被追问是否“利益输送”",
+      "link": "https://www.tmtpost.com/8231969.html",
+      "publishedAt": "2026-12-08T11:06:51.000Z",
+      "summary": "股价跌停。",
+      "fingerprint": "412cf6a8450ccb47"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "央企又诞生一个新势力，紫金矿业意外成为幕后大赢家",
+      "link": "https://www.tmtpost.com/8231541.html",
+      "publishedAt": "2026-12-08T11:06:46.000Z",
+      "summary": "四年前的一次落子。",
+      "fingerprint": "cd6c4377852432b0"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "LibTV陈冕：“超越”贾跃亭",
+      "link": "https://www.tmtpost.com/8232989.html",
+      "publishedAt": "2026-12-08T10:01:48.000Z",
+      "summary": "一种循环。",
+      "fingerprint": "7e7853c7e895e54a"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "大模型2026，谁在领跑谁在陪跑",
+      "link": "https://www.tmtpost.com/8233037.html",
+      "publishedAt": "2026-12-08T09:51:58.000Z",
+      "summary": "轮番领先成常态。",
+      "fingerprint": "97a8f116db15f073"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "阿里HappyWan45秒的胜利，和视频模型算不过来的账",
+      "link": "https://www.tmtpost.com/8232971.html",
+      "publishedAt": "2026-12-08T09:51:55.000Z",
+      "summary": "Sora没能跨过的那道坎还在。",
+      "fingerprint": "cc856dde54e26e64"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "如何面试成为大厂的公关总监",
+      "link": "https://www.tmtpost.com/8232387.html",
+      "publishedAt": "2026-12-08T09:45:45.000Z",
+      "summary": "经济萧条，大厂招的不是公关总监，是一根保险丝。",
+      "fingerprint": "f60e01fdedb8fe70"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "即时零售和社区团购，开始互相「抄作业」",
+      "link": "https://www.tmtpost.com/8232810.html",
+      "publishedAt": "2026-12-08T09:45:37.000Z",
+      "summary": "分工>替代。",
+      "fingerprint": "f37f61869cbf35ba"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "M4给MiniMax续命",
+      "link": "https://www.tmtpost.com/8232812.html",
+      "publishedAt": "2026-12-08T09:45:32.000Z",
+      "summary": "M4带回来的究竟是一次情绪修复，还是这家公司真正走出了困局？",
+      "fingerprint": "65becffb7c66ed00"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "Claude用户投奔谷歌，反重力再烂都挡不住",
+      "link": "https://www.tmtpost.com/8232826.html",
+      "publishedAt": "2026-12-08T09:45:26.000Z",
+      "summary": "模型好才是真的好。",
+      "fingerprint": "4a961c511a5aabe1"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "中一签赚超18万，中际旭创背后公司上市，早期机构回报达70倍",
+      "link": "https://www.tmtpost.com/8232955.html",
+      "publishedAt": "2026-12-08T09:45:20.000Z",
+      "summary": "猎奇智能上市，首日大涨372.68%。",
+      "fingerprint": "26f4246010ba6f48"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "AI正在终结廉价消费电子时代",
+      "link": "https://www.tmtpost.com/8232963.html",
+      "publishedAt": "2026-12-08T09:42:04.000Z",
+      "summary": "AI数据中心需求推高存储芯片成本，低价手机、电脑及影像设备随之涨价，消费电子的规模采购优势减弱。入门设备变贵，可能抬高互联网与AI使用门槛；行业要重新寻找低成本生产、维修升级和二手流通的价值。",
+      "fingerprint": "0966199752b7e084"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "最先用上物理AI的，可能是蓝翔的挖掘机师傅",
+      "link": "https://www.tmtpost.com/8232845.html",
+      "publishedAt": "2026-12-08T09:42:00.000Z",
+      "summary": "徐工、三一、柳工杀入新赛道。",
+      "fingerprint": "5073df506d014d41"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "本土酒店出海东南亚的蜜糖与砒霜，藏在这座老挝小城",
+      "link": "https://www.tmtpost.com/8232473.html",
+      "publishedAt": "2026-12-08T09:37:28.000Z",
+      "summary": "湄公河边，中国酒店出海的两张面孔。",
+      "fingerprint": "1704d33addb50a9e"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "美股23小时交易：亚洲的白天是筹码，不是赢家",
+      "link": "https://www.tmtpost.com/8232092.html",
+      "publishedAt": "2026-12-08T09:35:18.000Z",
+      "summary": "交易所为什么肯把机器开到深夜？",
+      "fingerprint": "7a18845a03bfc14e"
+    },
+    {
+      "sourceId": "tmtpost",
+      "title": "中位OS突破100个月，ALK抑制剂通往治愈之路",
+      "link": "https://www.tmtpost.com/8232335.html",
+      "publishedAt": "2026-12-08T09:35:13.000Z",
+      "summary": "未来还能延长到多久？",
+      "fingerprint": "95f4089ae934ae50"
+    }
+  ]
+}
